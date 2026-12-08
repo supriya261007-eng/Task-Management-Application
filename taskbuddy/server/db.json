@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "9fd91662-db9e-4db5-8037-12ca4547e3ed",
+      "name": "supriya",
+      "email": "supriya@gmail.com",
+      "hash": "$2a$10$smNuWqD.l2RYjO59alh5q.jlIzvt3HdJae2fhuUNO3YApUNIEGxGG"
+    }
+  ],
+  "tasks": []
+}
